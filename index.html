@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdul Basit Ali — Aspiring Full-Stack Developer &amp; Software Engineering Student</title>
+    <meta
+      name="description"
+      content="Personal 3D animated developer portfolio for Abdul Basit Ali, a BS Software Engineering student at Punjab Tianjin University of Technology (PTUT) based in Lahore, Pakistan."
+    />
+    <meta name="author" content="Abdul Basit Ali" />
+    <meta name="theme-color" content="#080A10" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Abdul Basit Ali — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Aspiring Full-Stack Developer and Software Engineering student at PTUT, Lahore. Building my future, one line of code at a time."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/profile.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdul Basit Ali — Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Aspiring Full-Stack Developer and Software Engineering student at PTUT, Lahore."
+    />
+
+    <!-- Google Fonts: Sora (display), Manrope (body), JetBrains Mono (indices/code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Three.js Import Map (CDN — no npm install required) -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand-logo" aria-label="Basit Ali Home">BASIT ALI<span class="brand-dot">.</span></a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="./assets/Basit_Ali_CV.pdf"
+            download="Basit_Ali_CV.pdf"
+            class="btn btn-nav-cv"
+            data-cv-download
+          >
+            Download CV
+          </a>
+          <button
+            type="button"
+            class="hamburger"
+            id="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#skills" class="mobile-nav-link">Skills</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#education" class="mobile-nav-link">Education</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a
+            href="./assets/Basit_Ali_CV.pdf"
+            download="Basit_Ali_CV.pdf"
+            class="btn btn-primary mobile-cv-btn"
+            data-cv-download
+          >
+            Download My CV
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ================= HERO SECTION ================= -->
+      <section id="home" class="hero" aria-label="Introduction">
+        <!-- 3D Background Scene Container (Three.js + 2D Fallback) -->
+        <div class="hero-canvas-wrap" id="hero-canvas-wrap" aria-hidden="true">
+          <canvas id="hero-fallback-canvas"></canvas>
+        </div>
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker hero-stagger">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span>Hello, I'm</span>
+            </p>
+
+            <h1 class="hero-title hero-stagger">Abdul Basit Ali</h1>
+
+            <div class="hero-role-row hero-stagger" aria-live="polite">
+              <span class="hero-role-prefix">Aspiring Full-Stack Developer</span>
+              <span class="role-separator" aria-hidden="true">·</span>
+              <span class="typing-wrap">
+                <span id="typed-role">Software Engineering Student</span>
+                <span class="typing-cursor" aria-hidden="true"></span>
+              </span>
+            </div>
+
+            <p class="hero-tagline hero-stagger">
+              Building My Future, One Line of Code at a Time.
+            </p>
+
+            <p class="hero-description hero-stagger">
+              I'm a Software Engineering student passionate about web development, modern technologies and building meaningful digital experiences.
+            </p>
+
+            <div class="hero-actions hero-stagger">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore My Work</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a
+                href="./assets/Basit_Ali_CV.pdf"
+                download="Basit_Ali_CV.pdf"
+                class="btn btn-secondary"
+                data-cv-download
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" x2="12" y1="15" y2="3"></line>
+                </svg>
+                <span>Download My CV</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost">Contact Me</a>
+            </div>
+
+            <div class="hero-meta hero-stagger">
+              <span class="location-line">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Lahore, Pakistan</span>
+              </span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>PTUT · BS Software Engineering</span>
+            </div>
+          </div>
+
+          <!-- Uploaded Portrait (True Transparent Alpha PNG Cutout) -->
+          <div class="hero-visual hero-stagger">
+            <div class="portrait-stage" data-parallax="0.04">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img
+                  src="./assets/profile-transparent.png"
+                  alt="Transparent cutout portrait of Abdul Basit Ali wearing a white button-down shirt and black trousers"
+                  class="portrait-img"
+                  width="632"
+                  height="1050"
+                  loading="eager"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Scroll Indicator -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+          <span class="scroll-text">Scroll</span>
+          <span class="scroll-track" aria-hidden="true">
+            <span class="scroll-thumb"></span>
+          </span>
+        </a>
+      </section>
+
+      <!-- Quiet Verified Context Strip -->
+      <section class="context-strip" aria-label="Academic and training overview">
+        <div class="container context-strip-inner">
+          <div class="context-item">
+            <span class="context-value tabular-nums">2026 – 2030</span>
+            <span class="context-label">BS Software Engineering, PTUT</span>
+          </div>
+          <div class="context-divider" aria-hidden="true"></div>
+          <div class="context-item">
+            <span class="context-value tabular-nums">Aug 2027</span>
+            <span class="context-label">Qalam IT Web Training (In Progress)</span>
+          </div>
+          <div class="context-divider" aria-hidden="true"></div>
+          <div class="context-item">
+            <span class="context-value tabular-nums">04</span>
+            <span class="context-label">Practice Projects Built</span>
+          </div>
+          <div class="context-divider" aria-hidden="true"></div>
+          <div class="context-item">
+            <span class="context-value">Lahore</span>
+            <span class="context-label">Pakistan</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ME SECTION ================= -->
+      <section id="about" class="section about-section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">About Me</p>
+            <h2 id="about-heading" class="section-title">The Person Behind The Code.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-portrait-col reveal">
+              <div class="about-photo-card">
+                <div class="about-photo-inner">
+                  <img
+                    src="./assets/profile.jpg"
+                    alt="Abdul Basit Ali — Software Engineering student based in Lahore"
+                    class="about-img"
+                    width="560"
+                    height="700"
+                    loading="lazy"
+                  />
+                  <div class="about-photo-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="about-photo-footer">
+                  <span class="photo-footer-primary">Punjab Tianjin University of Technology</span>
+                  <span class="photo-footer-secondary">Lahore, Pakistan · Started 2026</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-text-col">
+              <div class="about-prose reveal">
+                <p>
+                  I'm a Software Engineering student at Punjab Tianjin University of Technology (PTUT), currently developing my skills in modern web development.
+                </p>
+                <p>
+                  I'm learning frontend and backend technologies through practical training and personal projects. I enjoy exploring modern web technologies, creating digital experiences and continuously improving my development skills.
+                </p>
+                <p>
+                  My long-term ambition is to build useful digital products and establish my own technology company.
+                </p>
+              </div>
+
+              <div class="about-cards reveal">
+                <article class="info-card">
+                  <span class="info-index tabular-nums">01</span>
+                  <h3 class="info-title">Software Engineering Student</h3>
+                  <p class="info-desc">
+                    Pursuing BS Software Engineering at PTUT (2026 – 2030), building a strong computer science and engineering foundation.
+                  </p>
+                </article>
+                <article class="info-card">
+                  <span class="info-index tabular-nums">02</span>
+                  <h3 class="info-title">Web Development Learner</h3>
+                  <p class="info-desc">
+                    Training hands-on in HTML, CSS and JavaScript at Qalam IT while exploring React, Node.js, Express.js and MongoDB.
+                  </p>
+                </article>
+                <article class="info-card">
+                  <span class="info-index tabular-nums">03</span>
+                  <h3 class="info-title">Future Tech Entrepreneur</h3>
+                  <p class="info-desc">
+                    Focused on solving real problems with software, with the goal of building useful digital products and launching my own tech company.
+                  </p>
+                </article>
+              </div>
+
+              <div class="about-honesty-note reveal">
+                <span class="note-label">Current Experience</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="note-text">
+                  Beginner developer actively learning and building practice projects. Open to internships and entry-level learning opportunities.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TECHNICAL SKILLS SECTION ================= -->
+      <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <p class="section-kicker">My Tech Stack</p>
+              <h2 id="skills-heading" class="section-title">Tools I Practice &amp; Learn.</h2>
+              <p class="section-subtitle">
+                An honest snapshot of the web technologies I am currently practicing and those I am actively learning as part of my full-stack path.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter technologies by category">
+              <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">All</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="frontend">Frontend</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="framework">Framework</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="backend">Backend</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="database">Database</button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <!-- Frontend: HTML5 -->
+            <article class="skill-card tilt-card reveal" data-category="frontend">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-html" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 3l1.5 16L12 21l6.5-2L20 3H4z"></path>
+                    <path d="M8.5 8h7l-.4 4H9l.3 3.5L12 16.5l2.7-1 .3-2"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-practicing">Practicing</span>
+              </div>
+              <h3 class="skill-name">HTML5</h3>
+              <p class="skill-meta">Frontend · Semantic Markup</p>
+              <p class="skill-desc">
+                Structuring accessible, semantic page layouts and content hierarchy for modern websites.
+              </p>
+            </article>
+
+            <!-- Frontend: CSS3 -->
+            <article class="skill-card tilt-card reveal" data-category="frontend">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-css" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 3l1.5 16L12 21l6.5-2L20 3H4z"></path>
+                    <path d="M8 7.5h8L15 11H9.5l.4 3.5L12 15.5l2.1-1 .2-1.5"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-practicing">Practicing</span>
+              </div>
+              <h3 class="skill-name">CSS3</h3>
+              <p class="skill-meta">Frontend · Layout &amp; Styling</p>
+              <p class="skill-desc">
+                Styling clean user interfaces, responsive layouts and page sections using Flexbox, Grid and media queries.
+              </p>
+            </article>
+
+            <!-- Frontend: JavaScript -->
+            <article class="skill-card tilt-card reveal" data-category="frontend">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-js" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                    <path d="M10 10v5a2 2 0 0 1-2 2"></path>
+                    <path d="M14.5 15.5c.4.8 1.2 1.2 2 1.2 1 0 1.7-.6 1.7-1.4 0-.9-.7-1.2-1.6-1.6-.9-.4-1.6-.7-1.6-1.6 0-.8.7-1.4 1.6-1.4.8 0 1.4.4 1.7 1"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-learning">Currently Learning</span>
+              </div>
+              <h3 class="skill-name">JavaScript</h3>
+              <p class="skill-meta">Frontend · Interactivity &amp; APIs</p>
+              <p class="skill-desc">
+                Adding DOM interactivity, form validation and fetching external API data through ongoing hands-on training.
+              </p>
+            </article>
+
+            <!-- Framework: React.js -->
+            <article class="skill-card tilt-card reveal" data-category="framework">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-react" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="2"></circle>
+                    <ellipse cx="12" cy="12" rx="10" ry="4"></ellipse>
+                    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
+                    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-learning">Currently Learning</span>
+              </div>
+              <h3 class="skill-name">React.js</h3>
+              <p class="skill-meta">Framework · UI Components</p>
+              <p class="skill-desc">
+                Exploring component-based interface design as an additional technology alongside core HTML, CSS and JavaScript.
+              </p>
+            </article>
+
+            <!-- Backend: Node.js -->
+            <article class="skill-card tilt-card reveal" data-category="backend">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-node" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5L12 2.5z"></path>
+                    <path d="M9.5 15V9l5 6V9"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-learning">Currently Learning</span>
+              </div>
+              <h3 class="skill-name">Node.js</h3>
+              <p class="skill-meta">Backend · Server Runtime</p>
+              <p class="skill-desc">
+                Learning server-side JavaScript fundamentals and how backend runtimes handle requests and APIs.
+              </p>
+            </article>
+
+            <!-- Backend: Express.js -->
+            <article class="skill-card tilt-card reveal" data-category="backend">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-express" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 17l5-10"></path>
+                    <path d="M9 17L4 7"></path>
+                    <path d="M13 12h7"></path>
+                    <path d="M13 7h7"></path>
+                    <path d="M13 17h7"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-learning">Currently Learning</span>
+              </div>
+              <h3 class="skill-name">Express.js</h3>
+              <p class="skill-meta">Backend · API Routing</p>
+              <p class="skill-desc">
+                Practicing basic HTTP routing and structuring simple REST-style practice APIs with Express.js.
+              </p>
+            </article>
+
+            <!-- Database: MongoDB -->
+            <article class="skill-card tilt-card reveal" data-category="database">
+              <div class="skill-card-top">
+                <div class="skill-icon icon-mongo" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.5C8.5 7 7 10.6 7 14a5 5 0 0 0 10 0c0-3.4-1.5-7-5-11.5z"></path>
+                    <path d="M12 10v11.5"></path>
+                  </svg>
+                </div>
+                <span class="skill-stage stage-learning">Currently Learning</span>
+              </div>
+              <h3 class="skill-name">MongoDB</h3>
+              <p class="skill-meta">Database · Document Store</p>
+              <p class="skill-desc">
+                Introducing myself to document-based database concepts as part of my full-stack learning roadmap.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECT SHOWCASE ================= -->
+      <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Featured Projects</p>
+            <h2 id="projects-heading" class="section-title">Real Practice Websites &amp; Code Projects.</h2>
+            <p class="section-subtitle">
+              Screenshots from my actual website design practice work, alongside ongoing frontend and backend exercises. Source repositories have not been uploaded to GitHub yet.
+            </p>
+          </div>
+
+          <!-- Group 1: Real Website Screenshots -->
+          <div class="projects-group">
+            <div class="projects-group-head reveal">
+              <h3 class="projects-group-title">Website Design Practice</h3>
+              <span class="projects-group-meta">3 real screenshots · Scroll inside previews or open Details</span>
+            </div>
+
+            <div class="projects-grid projects-grid-showcase">
+              <!-- Project 01: Watch Store Website – Time Zone (Featured Full-Width on Desktop) -->
+              <article class="project-card project-card--screenshot project-card--featured reveal" data-project-id="0">
+                <div class="screenshot-frame">
+                  <div class="screenshot-chrome" aria-hidden="true">
+                    <span class="chrome-label">Time Zone — Watch Store Homepage</span>
+                    <span class="chrome-hint">Scroll preview</span>
+                  </div>
+                  <div class="screenshot-viewport screenshot-viewport--tall" tabindex="0" aria-label="Scrollable screenshot of Time Zone Watch Store Website">
+                    <img
+                      src="./assets/aistudio/Assignment_no.12_bf81b94d.jpg"
+                      alt="Full-page screenshot of Time Zone watch store e-commerce website showing hero section, New Arrivals, photo gallery, Popular Items, Watch of Choice spotlights, service highlights bar and footer"
+                      class="screenshot-img"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 01</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">E-Commerce Website Practice</span>
+                  </div>
+                  <h3 class="project-title">Time Zone – Watch Store Website</h3>
+                  <p class="project-desc">
+                    A watch store homepage practice layout featuring a bold hero section, New Arrivals, editorial watch gallery, Popular Items grid, two Watch of Choice spotlights, service bar and multi-column footer.
+                  </p>
+                  <div class="project-footer">
+                    <span class="project-tags">Web Design · Practice Build</span>
+                    <button type="button" class="project-details-btn" data-open-project="0">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 02: Creative Landing Page -->
+              <article class="project-card project-card--screenshot reveal" data-project-id="1">
+                <div class="screenshot-frame">
+                  <div class="screenshot-chrome" aria-hidden="true">
+                    <span class="chrome-label">Creative Landing Page</span>
+                    <span class="chrome-hint">Scroll preview</span>
+                  </div>
+                  <div class="screenshot-viewport" tabindex="0" aria-label="Scrollable screenshot of Creative Landing Page">
+                    <img
+                      src="./assets/aistudio/Assignment_no.10_2e5097fa.png"
+                      alt="Full-page screenshot of Creative Landing Page with teal and orange curved hero section, Marketing and Flexibility feature cards, course pricing card, newsletter bar and contact form"
+                      class="screenshot-img"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 02</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">Landing Page Practice</span>
+                  </div>
+                  <h3 class="project-title">Creative Landing Page</h3>
+                  <p class="project-desc">
+                    A teal-and-orange marketing and course landing page practice layout with organic curved shapes, feature cards, a team pricing section, newsletter banner and contact form.
+                  </p>
+                  <div class="project-footer">
+                    <span class="project-tags">Web Design · Practice Build</span>
+                    <button type="button" class="project-details-btn" data-open-project="1">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 03: Home Decor Website -->
+              <article class="project-card project-card--screenshot reveal" data-project-id="2">
+                <div class="screenshot-frame">
+                  <div class="screenshot-chrome" aria-hidden="true">
+                    <span class="chrome-label">Home Decor Website</span>
+                    <span class="chrome-hint">Scroll preview</span>
+                  </div>
+                  <div class="screenshot-viewport" tabindex="0" aria-label="Scrollable screenshot of Home Decor Website">
+                    <img
+                      src="./assets/aistudio/Assignment__1__bcd0519f.png"
+                      alt="Full-page screenshot of Home Decor furniture and interior website showing interior hero banner, About Us section, highlights row, split layout, social gallery and footer"
+                      class="screenshot-img"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 03</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">Interior Website Practice</span>
+                  </div>
+                  <h3 class="project-title">Home Decor Website</h3>
+                  <p class="project-desc">
+                    A home interior and furniture website layout featuring a full-width hero banner, About Us story, three-column highlights, split interior section, four-photo social gallery and footer.
+                  </p>
+                  <div class="project-footer">
+                    <span class="project-tags">Web Design · Practice Build</span>
+                    <button type="button" class="project-details-btn" data-open-project="2">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 2: Development & API Practice (Code-Themed Visuals Only) -->
+          <div class="projects-group projects-group--spaced">
+            <div class="projects-group-head reveal">
+              <h3 class="projects-group-title">Development &amp; API Practice</h3>
+              <span class="projects-group-meta">4 practice exercises · Screenshots not yet added</span>
+            </div>
+
+            <div class="projects-grid">
+              <!-- Project 04: Student Portal -->
+              <article class="project-card project-card--code tilt-card reveal" data-project-id="3">
+                <div class="project-visual visual-code-blue" aria-hidden="true">
+                  <div class="mock-code-card">
+                    <div class="mock-code-head">
+                      <span class="code-label">student-portal.html</span>
+                      <span class="code-lang">Markup</span>
+                    </div>
+                    <pre class="mock-pre"><code><span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"student-portal"</span><span class="tok-tag">&gt;</span>
+  <span class="tok-tag">&lt;header&gt;</span>Student Portal<span class="tok-tag">&lt;/header&gt;</span>
+  <span class="tok-tag">&lt;main</span> <span class="tok-attr">id</span>=<span class="tok-str">"portal-view"</span><span class="tok-tag">&gt;&lt;/main&gt;</span>
+<span class="tok-tag">&lt;/section&gt;</span></code></pre>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 04</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">Practice Project</span>
+                  </div>
+                  <h3 class="project-title">Student Portal</h3>
+                  <p class="project-desc">A student management practice project.</p>
+                  <div class="project-footer">
+                    <span class="project-tags">Practice Exercise</span>
+                    <button type="button" class="project-details-btn" data-open-project="3">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 05: Teacher Dashboard -->
+              <article class="project-card project-card--code tilt-card reveal" data-project-id="4">
+                <div class="project-visual visual-code-violet" aria-hidden="true">
+                  <div class="mock-code-card">
+                    <div class="mock-code-head">
+                      <span class="code-label">teacher-dashboard.css</span>
+                      <span class="code-lang">Stylesheet</span>
+                    </div>
+                    <pre class="mock-pre"><code><span class="tok-sel">.teacher-layout</span> {
+  <span class="tok-prop">display</span>: <span class="tok-str">grid</span>;
+  <span class="tok-prop">gap</span>: <span class="tok-val">1.5rem</span>;
+  <span class="tok-prop">align-items</span>: <span class="tok-str">start</span>;
+}</code></pre>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 05</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">Practice Project</span>
+                  </div>
+                  <h3 class="project-title">Teacher Dashboard</h3>
+                  <p class="project-desc">A dashboard interface for teacher-related management.</p>
+                  <div class="project-footer">
+                    <span class="project-tags">Practice Exercise</span>
+                    <button type="button" class="project-details-btn" data-open-project="4">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 06: User Management API -->
+              <article class="project-card project-card--code tilt-card reveal" data-project-id="5">
+                <div class="project-visual visual-api" aria-hidden="true">
+                  <div class="mock-code-card">
+                    <div class="mock-code-head">
+                      <span class="code-label">users.routes.js</span>
+                      <span class="code-lang">Express</span>
+                    </div>
+                    <div class="mock-code-lines">
+                      <div class="code-row"><span class="tok-method">GET</span><span class="tok-path">/api/users</span></div>
+                      <div class="code-row"><span class="tok-method tok-post">POST</span><span class="tok-path">/api/users</span></div>
+                      <div class="code-row"><span class="tok-method tok-put">PUT</span><span class="tok-path">/api/users/:id</span></div>
+                      <div class="code-row"><span class="tok-method tok-del">DELETE</span><span class="tok-path">/api/users/:id</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 06</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">Practice API</span>
+                  </div>
+                  <h3 class="project-title">User Management API</h3>
+                  <p class="project-desc">A practice API project using Node.js and Express.js.</p>
+                  <div class="project-footer">
+                    <span class="project-tags">Node.js · Express.js</span>
+                    <button type="button" class="project-details-btn" data-open-project="5">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 07: JSONPlaceholder Users & Posts Application -->
+              <article class="project-card project-card--code tilt-card reveal" data-project-id="6">
+                <div class="project-visual visual-fetch" aria-hidden="true">
+                  <div class="mock-code-card">
+                    <div class="mock-code-head">
+                      <span class="code-label">app.js</span>
+                      <span class="code-lang">Fetch API</span>
+                    </div>
+                    <pre class="mock-pre"><code><span class="tok-kw">const</span> users = <span class="tok-kw">await</span> <span class="tok-fn">fetch</span>(
+  <span class="tok-str">'/users'</span>
+).<span class="tok-fn">then</span>(r =&gt; r.<span class="tok-fn">json</span>());
+
+<span class="tok-kw">const</span> posts = <span class="tok-kw">await</span> <span class="tok-fn">fetch</span>(
+  <span class="tok-str">`/posts?userId=${id}`</span>
+);</code></pre>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta-line">
+                    <span class="project-number tabular-nums">Project 07</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span class="project-type">API Practice</span>
+                  </div>
+                  <h3 class="project-title">JSONPlaceholder Users &amp; Posts Application</h3>
+                  <p class="project-desc">
+                    A JavaScript practice project that fetches user information and related posts from an external API.
+                  </p>
+                  <div class="project-footer">
+                    <span class="project-tags">JavaScript · External API</span>
+                    <button type="button" class="project-details-btn" data-open-project="6">
+                      <span>View Details</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EDUCATION & JOURNEY SECTION ================= -->
+      <section id="education" class="section journey-section" aria-labelledby="journey-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">My Journey</p>
+            <h2 id="journey-heading" class="section-title">Education &amp; Learning Timeline.</h2>
+            <p class="section-subtitle">
+              Academic milestones and ongoing web development training shaping my path in software engineering.
+            </p>
+          </div>
+
+          <div class="timeline" id="timeline">
+            <div class="timeline-rail" aria-hidden="true">
+              <div class="timeline-progress" id="timeline-progress"></div>
+            </div>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-node" aria-hidden="true"></div>
+              <div class="timeline-year tabular-nums">2026 – 2030</div>
+              <div class="timeline-card">
+                <div class="timeline-card-head">
+                  <h3 class="timeline-title">BS Software Engineering</h3>
+                  <span class="timeline-state">Expected 2030</span>
+                </div>
+                <p class="timeline-org">Punjab Tianjin University of Technology (PTUT)</p>
+                <p class="timeline-desc">
+                  Started in 2026 and currently in progress. Developing foundational knowledge in software engineering principles, programming and modern web technologies.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-node" aria-hidden="true"></div>
+              <div class="timeline-year tabular-nums">2026 – 2027</div>
+              <div class="timeline-card">
+                <div class="timeline-card-head">
+                  <h3 class="timeline-title">Web Development Training</h3>
+                  <span class="timeline-state">In Progress · Aug 2027</span>
+                </div>
+                <p class="timeline-org">Qalam IT</p>
+                <p class="timeline-desc">
+                  Practical learning in HTML, CSS and JavaScript, focused on structuring web pages, styling responsive layouts and practicing hands-on front-end development.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-node" aria-hidden="true"></div>
+              <div class="timeline-year tabular-nums">2026</div>
+              <div class="timeline-card">
+                <div class="timeline-card-head">
+                  <h3 class="timeline-title">Intermediate – ICS</h3>
+                  <span class="timeline-state tabular-nums">63%</span>
+                </div>
+                <p class="timeline-org">GCT College</p>
+                <p class="timeline-desc">
+                  Completed Intermediate in Computer Science, strengthening analytical thinking and core computing fundamentals.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-node" aria-hidden="true"></div>
+              <div class="timeline-year tabular-nums">2024</div>
+              <div class="timeline-card">
+                <div class="timeline-card-head">
+                  <h3 class="timeline-title">Matriculation</h3>
+                  <span class="timeline-state tabular-nums">980 / 1200 marks</span>
+                </div>
+                <p class="timeline-org">The Trust School</p>
+                <p class="timeline-desc">
+                  Completed secondary education with strong foundational results before continuing into computer science.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PERSONAL GOALS SECTION ================= -->
+      <section class="section goals-section" aria-labelledby="goals-heading">
+        <div class="container">
+          <div class="goals-panel reveal">
+            <canvas id="goals-particles" class="goals-canvas" aria-hidden="true"></canvas>
+            <div class="goals-content">
+              <p class="section-kicker">Beyond The Code</p>
+              <h2 id="goals-heading" class="goals-headline">
+                Continuous learning toward building software that lasts.
+              </h2>
+              <p class="goals-copy">
+                My journey is about continuous learning, building meaningful software and exploring new technologies. My long-term goal is to establish my own technology company and create useful digital solutions.
+              </p>
+              <div class="interests-line" aria-label="Career interests">
+                <span>Software Engineering</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Full-Stack Development</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Frontend Development</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Modern Web Technologies</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>AI-powered Software Solutions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT SECTION ================= -->
+      <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Let's Connect</p>
+            <h2 id="contact-heading" class="section-title">Start a Conversation.</h2>
+            <p class="section-subtitle">
+              Have an opportunity, idea or project in mind? I'd love to hear from you.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <div class="contact-block">
+                <span class="contact-label">Email</span>
+                <div class="contact-email-row">
+                  <a href="mailto:basit12345ali678@gmail.com" class="contact-value contact-link">
+                    basit12345ali678@gmail.com
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-block">
+                <span class="contact-label">Location</span>
+                <p class="contact-value">Lahore, Pakistan</p>
+              </div>
+
+              <div class="contact-block">
+                <span class="contact-label">Social Profiles</span>
+                <ul class="social-list">
+                  <li>
+                    <a
+                      href="https://github.com/basit-11"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-item"
+                    >
+                      <span class="social-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                          <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                        </svg>
+                      </span>
+                      <span class="social-text">
+                        <strong>GitHub</strong>
+                        <span>github.com/basit-11</span>
+                      </span>
+                      <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://linkedin.com/in/abdul-basit-ali-106a5a433"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-item"
+                    >
+                      <span class="social-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                          <rect width="4" height="12" x="2" y="9"></rect>
+                          <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                      </span>
+                      <span class="social-text">
+                        <strong>LinkedIn</strong>
+                        <span>in/abdul-basit-ali-106a5a433</span>
+                      </span>
+                      <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://instagram.com/basittofficial"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-item"
+                    >
+                      <span class="social-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                      </span>
+                      <span class="social-text">
+                        <strong>Instagram</strong>
+                        <span>@basittofficial</span>
+                      </span>
+                      <span class="social-arrow" aria-hidden="true">&nearr;</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-form-wrap reveal">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contact-name">Name</label>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      name="name"
+                      placeholder="Your name"
+                      autocomplete="name"
+                      required
+                      aria-describedby="name-error"
+                    />
+                    <span class="field-error" id="name-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      name="email"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                      aria-describedby="email-error"
+                    />
+                    <span class="field-error" id="email-error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input
+                    type="text"
+                    id="contact-subject"
+                    name="subject"
+                    placeholder="Opportunity, collaboration or question"
+                    required
+                    aria-describedby="subject-error"
+                  />
+                  <span class="field-error" id="subject-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                    aria-describedby="message-error"
+                  ></textarea>
+                  <span class="field-error" id="message-error" role="alert"></span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                    <span class="btn-label">Send Message</span>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                  </button>
+                  <a
+                    href="mailto:basit12345ali678@gmail.com"
+                    class="mailto-fallback"
+                    id="mailto-fallback-link"
+                  >
+                    Or send via email app
+                  </a>
+                </div>
+
+                <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">BASIT ALI<span class="brand-dot">.</span></a>
+          <p class="footer-headline">Aspiring Full-Stack Developer · Software Engineering Student</p>
+          <a href="mailto:basit12345ali678@gmail.com" class="footer-email">basit12345ali678@gmail.com</a>
+        </div>
+
+        <div class="footer-right">
+          <nav class="footer-socials" aria-label="Footer social links">
+            <a href="https://github.com/basit-11" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/abdul-basit-ali-106a5a433" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://instagram.com/basittofficial" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </nav>
+          <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m18 15-6-6-6 6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Abdul Basit Ali. All rights reserved.</p>
+        <p class="footer-location">Lahore, Pakistan</p>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog" id="modal-dialog">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+
+        <div class="modal-layout" id="modal-layout">
+          <!-- Larger Screenshot Preview Column (shown only for screenshot projects) -->
+          <div class="modal-preview-col" id="modal-preview-col" hidden>
+            <div class="modal-preview-toolbar">
+              <span class="modal-preview-label">Full Project Screenshot</span>
+              <div class="modal-view-toggle" role="group" aria-label="Screenshot view mode">
+                <button type="button" class="view-mode-btn active" data-view-mode="scroll" aria-pressed="true">Full Width</button>
+                <button type="button" class="view-mode-btn" data-view-mode="fit" aria-pressed="false">Fit Whole Page</button>
+              </div>
+            </div>
+            <div class="modal-screenshot-viewport" id="modal-screenshot-viewport" tabindex="0">
+              <img
+                id="modal-screenshot-img"
+                src=""
+                alt=""
+                class="modal-screenshot-img"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <!-- Project Metadata Column -->
+          <div class="modal-info-col">
+            <p class="modal-kicker" id="modal-kicker">Project 01 · E-Commerce Website Practice</p>
+            <h3 class="modal-title" id="modal-title">Time Zone – Watch Store Website</h3>
+            <p class="modal-desc" id="modal-desc"></p>
+
+            <div class="modal-features-block" id="modal-features-block" hidden>
+              <h4 class="modal-section-label">Visible Design Features</h4>
+              <ul class="modal-features-list" id="modal-features-list"></ul>
+            </div>
+
+            <div class="modal-meta-row">
+              <span class="modal-meta-label">Category</span>
+              <span class="modal-meta-value" id="modal-category"></span>
+            </div>
+
+            <div class="modal-meta-row" id="modal-tech-row">
+              <span class="modal-meta-label">Technologies</span>
+              <span class="modal-meta-value" id="modal-tech"></span>
+            </div>
+
+            <div class="modal-note" id="modal-note">
+              This is a personal practice project. Its repository has not been published to GitHub yet, so no external link is shown.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts (Vanilla JS, no frameworks) -->
+    <script defer src="./js/three-scene.js"></script>
+    <script defer src="./js/animations.js"></script>
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
